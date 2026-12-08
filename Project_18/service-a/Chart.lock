@@ -1,0 +1,6 @@
+dependencies:
+- name: platform-lib
+  repository: file://../platform-lib
+  version: 0.3.1
+digest: sha256:2eb288c3216e5d16f8135b97d4d07bcd0f79ca0b536b7efb448e0e8e5b7b93c5
+generated: "2026-12-08T13:43:34.380889-05:00"

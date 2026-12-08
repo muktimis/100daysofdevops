@@ -1,0 +1,7 @@
+replicaCount: 3
+image:
+  repository: hashicorp/http-echo
+port: 80
+args:
+  - "-listen=:8080"
+  - "-text=hello from service-b"
